@@ -16,11 +16,13 @@ Production-ready task management REST API built with Spring Boot, featuring JWT 
 API Base URL:
 https://taskflow-api-opdf.onrender.com/  
 
+Swagger UI (API Documentation):
+https://taskflow-api-opdf.onrender.com/swagger-ui/index.html
+
 ---
 
 ## API Documentation
 
-- [API Documentation](https://taskflow-api-opdf.onrender.com/swagger-ui/index.html)
 - [System Design Document](DESIGN.md)
 
 ---
